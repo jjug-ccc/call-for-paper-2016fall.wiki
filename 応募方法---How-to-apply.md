@@ -1,4 +1,4 @@
-## セッション・講演者情報記入
+## ✏️ セッション・講演者情報記入
 1. `issue`を選択してください. / Go to `issue` tab.  
 <img src="https://github.com/jjug-ccc/call-for-paper-2016fall/blob/master/issue.png" width="700">
 
@@ -7,7 +7,7 @@
 
 1. テンプレートが表示されるので必要事項をご記入ください. / Type required information.  
 
-### 記入内容詳細 / What to write
+### ❓ 記入内容詳細 / What to write
 
 #### セッション概要 / Session Description
 
@@ -23,21 +23,51 @@ Please fill in the details of your session. These will be published like the fol
 
 ***
 
-## ラベル付与
+## ✏️ ラベル付与
 1. `Labels`をクリックして下さい. / Click `Labels`.  
 <img src="https://github.com/jjug-ccc/call-for-paper-2016fall/blob/master/labels.png" width="700">
 
 1. 以下5つの項目をそれぞれ選択して下さい. / Select labels as following five items.
 
-* 言語 / Language
-* 難易度 / Experience Level
 * カテゴリ / Category
+* 言語 / Language used in your session
+* 難易度 / Experience Level
 * テーマ / Theme
 * 種類 / Talk Type
 
-### ラベル詳細 / About labels
+### ❓ ラベル詳細 / About labels
 
-## issue登録
+#### カテゴリ / Category
+* Java SE
+* Java EE or Server Side Java (ex. Spring)
+* Java ME or Embedded Java
+* Java VMs
+* JVM Languages
+* Development and operations
+* その他 / Others (issueに追記願います / Write on your issue)
+
+#### 言語 / Language
+* 日本語 / Japanese
+* 英語 / English
+
+#### 難易度 / Experience Level
+* 上級者向け / Advanced
+* 中級者向け / Intermediate
+* 初心者向け / Beginner
+
+#### テーマ / Theme
+テーマについては右のページをご覧いただき、合うと思われるものをお選びください。 / Please take a look at this page explaining about themes, and select one matching your session well.：[link](http://www.java-users.jp?page_id=2742)
+* テクノロジー枠 / Technology
+* 基礎枠 / Java Basis
+* コミュニティ枠 / Community
+* ルーキー枠 / Rookies
+* ハンズオン枠 / Workshop
+
+#### 種類 / Talk Type
+* 
+
+
+## ✏️ issue登録
 1. 記入・ラベル付与が完了したら、`Submit new issue`をクリックしてください. / Click `Submit new issue` after writing information and putting labels.  
 <img src="https://github.com/jjug-ccc/call-for-paper-2016fall/blob/master/submit.png" width="700">
 
@@ -45,6 +75,6 @@ Please fill in the details of your session. These will be published like the fol
 
 ***
 
-## Google Form記入
+## ✏️ Google Form記入
 1. 以下のフォームご記入をお願いいたします. / Fill in the blanks on Google Forms.
 [Google Forms](https://docs.google.com/forms/d/e/1FAIpQLSfUlp3rSovSfP6UHem8detnFoyf85WUdVJ-VSPl1uQ33BCf8Q/viewform)
