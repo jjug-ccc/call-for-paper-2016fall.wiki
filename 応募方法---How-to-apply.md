@@ -64,7 +64,7 @@ Please fill in the details of your session. These will be published like the fol
 * ハンズオン枠 / Workshop
 
 #### 種類 / Talk Type
-お選びいただいたテーマに応じて選択可能な種類が異なりますのでご注意ください。 / A talk type you can choose varies due to the theme selected above.  
+お選びいただいたテーマに応じて選択可能な種類が異なりますのでご注意ください。 / A talk type you can choose varies due to the selected theme.  
 * Standard (50min) : ルーキー枠・ハンズオン枠以外 / for themes other than "Rookies" and "Workshop"
 * Short (20min) : コミュニティ枠・ルーキー枠用 / for themes "Community" or "Rookies"
 * Workshop (110min) : ハンズオン枠用 / for the theme "Workshop"
