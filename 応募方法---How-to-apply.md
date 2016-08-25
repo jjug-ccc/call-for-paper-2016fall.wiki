@@ -3,7 +3,7 @@
 
 1. `New issue`をクリックしてください. / Click `New issue`.
 
-1. テンプレートが表示されるので必要事項をご記入ください. /  after typing required information.
+1. テンプレートが表示されるので必要事項をご記入ください. / Type required information.
 
 ### 記入内容詳細
 
