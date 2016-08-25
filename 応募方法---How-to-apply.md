@@ -56,7 +56,7 @@ Please fill in the details of your session. These will be published like the fol
 * 初心者向け / Beginner
 
 #### テーマ / Theme
-テーマについては右のページをご覧いただき、合うと思われるものをお選びください。 / Please take a look at this page explaining about themes, and select one matching your session well.：[link](http://www.java-users.jp?page_id=2742)
+テーマについてはリンク先のページをご覧いただき、合うと思われるものをお選びください。 / Please take a look at this page explaining about themes, and select one matching your session well.：[link](http://www.java-users.jp?page_id=2742)
 * テクノロジー枠 / Technology
 * 基礎枠 / Java Basis
 * コミュニティ枠 / Community
@@ -64,8 +64,9 @@ Please fill in the details of your session. These will be published like the fol
 * ハンズオン枠 / Workshop
 
 #### 種類 / Talk Type
-* 
-
+* Standard (50min) : ルーキー枠・ハンズオン枠以外 / for themes other than "Rookies" and "Workshop"
+* Short (20min) : コミュニティ枠・ルーキー枠用 / for themes "Community" or "Rookies"
+* Workshop (110min) : ハンズオン枠用 / for the theme "Workshop"
 
 ## ✏️ issue登録
 1. 記入・ラベル付与が完了したら、`Submit new issue`をクリックしてください. / Click `Submit new issue` after writing information and putting labels.  
