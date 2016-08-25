@@ -72,8 +72,10 @@ Please fill in the details of your session. These will be published like the fol
 1. 記入・ラベル付与が完了したら、`Submit new issue`をクリックしてください. / Click `Submit new issue` after writing information and putting labels.  
 <img src="https://github.com/jjug-ccc/call-for-paper-2016fall/blob/master/submit.png" width="700">
 
-**ご記入内容・ラベルともにあとから編集可能です.** / **You can edit after submission.**  
-**漏れがないことをご確認下さい. 記入項目は7つ, ラベルは5つ(5色)あればOKです.** / **Confirm that there are no omissions. 7 items is to be written in the text area, and five-color-labels should be choesn.**
+**ご記入内容・ラベルともにあとから編集可能です.**  
+**漏れがないことをご確認下さい. 記入項目は7つ, ラベルは5つ(5色)あればOKです.**  
+**You can edit after submission.**  
+**Confirm that there are no omissions. 7 items is to be written in the text area, and five-color-labels should be choesn.**  
 
 ***
 
