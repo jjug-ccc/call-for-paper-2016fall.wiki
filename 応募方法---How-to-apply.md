@@ -73,6 +73,7 @@ Please fill in the details of your session. These will be published like the fol
 <img src="https://github.com/jjug-ccc/call-for-paper-2016fall/blob/master/submit.png" width="700">
 
 **ご記入内容・ラベルともにあとから編集可能です.** / **You can edit after submission.**  
+**漏れがないことをご確認下さい. 記入項目は7つ, ラベルは5つ(5色)あればOKです.** / **Confirm that there are no omissions. 7 items is to be written in the text area, and five-color-labels should be choesn.**
 
 ***
 
